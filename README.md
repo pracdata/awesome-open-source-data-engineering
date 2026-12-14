@@ -184,6 +184,7 @@ For more information about the above compiled landscape for 2025, please refer t
 ### Universal Lakehouse
 - [Apache XTable](https://github.com/apache/incubator-xtable) - A unified framework supporting interoperability across multiple open-source table formats
 - [Apache Amoro](https://github.com/apache/amoro) - A Lakehouse management system built on open data lake formats
+- [Limnos](https://github.com/naaico-tech/limnos) - A self-hosted lakehouse on DuckDB and DuckLake, with an Arrow Flight SQL gateway, per-user table grants and scheduled dbt runs
 
 ## DATA INTEGRATION
 
