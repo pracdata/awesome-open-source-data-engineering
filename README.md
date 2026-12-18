@@ -310,6 +310,7 @@ For more information about the above compiled landscape for 2025, please refer t
 - [Pandera](https://github.com/unionai-oss/pandera) - A light-weight, flexible, and expressive statistical data testing library
 - [Soda](https://github.com/sodadata/soda-core) - A CLI tool and Python library for data quality testing
 - [Pydantic](https://github.com/pydantic/pydantic) - A data validation library using Python type hints 
+- [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) - Offline Python CLI for .NET vs SQL Server decimal rounding tie-out and SHA-256/Ed25519 release manifest verification.
 
 ### Data Versioning
 - [LakeFS](https://github.com/treeverse/lakeFS) - A data version control for data stored in data lakes
